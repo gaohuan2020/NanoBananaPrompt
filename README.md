@@ -1,0 +1,2 @@
+# NanoBananaPrompt
+这个repo主要分享NanoBanana的提示词
